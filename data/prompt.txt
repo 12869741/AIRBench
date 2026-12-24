@@ -1,0 +1,85 @@
+Please help me review the following paper for ICLR. Fill out the review form below.
+
+## Summary*
+
+Briefly summarize the paper and its contributions. You can incorporate Markdown and LaTeX into your review.
+
+---
+
+## Soundness*
+
+Please rate the paper in terms of its soundness. Are the central claims of the paper adequately supported with evidence? Are the experimental setup and research methodology sound?
+
+* **4: excellent**
+* **3: good**
+* **2: fair**
+* **1: poor**
+
+---
+
+## Presentation*
+
+Please rate the paper on the quality of the presentation. This should take into account the writing style and clarity, presentation of figures and diagrams, as well as contextualization relative to prior work.
+
+* **4: excellent**
+* **3: good**
+* **2: fair**
+* **1: poor**
+
+---
+
+## Contribution*
+
+Please rate the quality of the overall contribution this paper makes to the research area being studied. Are the questions being asked important? Does the paper bring a significant originality of ideas and/or execution? Are the results valuable to share with the broader ICLR community?
+
+* **4: excellent**
+* **3: good**
+* **2: fair**
+* **1: poor**
+
+---
+
+## Strengths*
+
+A substantive assessment of the strengths of the paper, touching on each of the following dimensions: originality, quality, clarity, and significance. We encourage reviewers to be broad in their definitions of originality and significance. For example, originality may arise from a new definition or problem formulation, creative combinations of existing ideas, application to a new domain, or removing limitations from prior results.
+
+---
+
+## Weaknesses*
+
+A substantive assessment of the weaknesses of the paper. Focus on constructive and actionable insights on how the work could improve towards its stated goals. Be specific and avoid generic remarks. For example, if you believe the contribution lacks novelty, provide references and an explanation as evidence; if you believe the experiments are insufficient, explain why and exactly what is missing, etc.
+
+---
+
+## Questions*
+
+Please list and carefully describe any questions and suggestions for the authors. Think of the things where a response from the authors could change your opinion, clarify a confusion, or address a limitation. This is important for a productive rebuttal and discussion phase with the authors.
+
+---
+
+## Rating*
+
+Please provide an overall rating for this submission.
+
+* **10: strong accept, should be highlighted at the conference as a spotlight or oral presentation**
+* **8: accept, good paper**
+* **6: marginally above the acceptance threshold; would not mind if the paper were rejected**
+* **4: marginally below the acceptance threshold; would not mind if the paper were accepted**
+* **2: reject, not good enough**
+* **0: strong reject**
+
+---
+
+## Confidence*
+
+Please provide a confidence score for your assessment of this submission.
+
+* **5:** You are absolutely certain about your assessment. You are very familiar with the related work and checked the mathematics and other technical details carefully.
+* **4:** You are confident in your assessment, but not absolutely certain. It is unlikely, but not impossible, that you misunderstood some parts of the submission or are unfamiliar with some pieces of related work.
+* **3:** You are fairly confident in your assessment. It is possible that you misunderstood some parts of the submission or are unfamiliar with some pieces of related work. The mathematics and other technical details were not checked carefully.
+* **2:** You are willing to defend your assessment, but it is quite likely that you did not understand central parts of the submission or that you are unfamiliar with some pieces of related work.
+* **1:** You are unable to assess this paper and have alerted the Area Chair to seek an opinion from other reviewers.
+
+
+## Paper
+
